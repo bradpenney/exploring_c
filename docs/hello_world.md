@@ -10,6 +10,11 @@ Every C program, from a five-line utility to the Linux kernel, has the same outl
 
 This page writes that program, explains each line, compiles it with strict warnings, and shows the exit status it hands back to the shell.
 
+<figure markdown>
+![Diagram: hello.c goes into gcc with -std=c23 -Wall -Wextra -pedantic. If the stdio.h include is missing, gcc stops with "error: implicit declaration of function printf" and no executable. Otherwise it builds the native executable hello. Running ./hello produces two things: the text hello, world on standard output, and exit status 0, which echo $? reads.](images/hello_world/compile_and_run.svg){ width="900" }
+<figcaption>One fork at compile time (an executable, or an error and nothing to run) and two outputs at run time: the text on the terminal and the exit status the shell keeps.</figcaption>
+</figure>
+
 ## Installing a Compiler
 
 C source has to be compiled before it runs, so a compiler comes first. The examples use `gcc`; `clang` accepts the same flags. C23 support (`-std=c23`) needs GCC 14 or Clang 18 or later; older compilers spell it `-std=c2x`.
