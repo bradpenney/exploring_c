@@ -1,41 +1,32 @@
 ---
+date: "2025-09-10 21:33"
 title: "Memory, Pointers, and Systems Programming"
+description: "Modern C (C23) from first principles: compiling, pointers, memory, and how C programs talk to the operating system, with every example compiled and run."
 ---
 
 <img src="images/exploring_c.png" alt="Exploring C" class="img-responsive-right" width="300">
 
 # Welcome to Exploring C
 
-This site is all about digging into the C programming language — the bedrock
-of operating systems, compilers, and much of the software we still rely on
-today. 🖥️⚙️
+C is the language underneath operating systems, compilers, language runtimes and most embedded firmware. Its abstractions sit close to the hardware, so learning C means learning what memory, pointers and system calls actually are, rather than what a higher-level language hides.
 
-Here you’ll find a mix of fundamentals, practical code examples, and the
-occasional deep dive into the quirks that make C both powerful and, at times,
-a little puzzling. Whether you’re chasing pointers, wrangling memory, or just
-curious about how C shaped the Linux kernel, this space is for you.
+This site works through modern C (the C23 standard) from first principles, with every example compiled with strict warnings and run before it's published.
 
-## Topics to Explore 🔍
+## Topics to Explore
 
-- The core syntax and style of Modern C ✍️
-- Memory management: pointers, malloc, and friends 🧩
-- Structs, unions, and other data-wrangling tricks 🗂️
-- System calls and how C talks to the OS 🛠️
-- Real-world examples drawn from Linux and beyond 🐧
+The site starts with a single article and grows from there:
 
-Stick around — I’ll be adding notes, experiments, and lessons learned as I
-work through Modern C (Jens Gustedt, 2024) and classic texts like *APUE*.
-Thanks for visiting, and happy hacking in C! 👋
+- **[Hello World](hello_world.md)** — the smallest complete program: headers, `main`, compiling with `gcc`, and the exit status a program hands back to the shell.
 
-New here? Start with [Hello, World](hello_world.md) — the smallest program C can run, and the shape every C file follows from here on.
+Planned topics *(in progress)* will cover the compilation process, pointers, the stack and the heap, memory management with `malloc` and `free`, structs and unions, and the system calls C uses to talk to the operating system, with examples drawn from Linux.
 
 ## Part of the BradPenney.io Network
 
-C is the language underneath a lot of the other sites here — the Linux kernel, most compilers, and a good chunk of embedded firmware are written in it. This site is part of a family of progressive technical learning resources:
+C is the language underneath a lot of the other sites here: the Linux kernel, most compilers, and a good share of embedded firmware are written in it. This site is part of a family of progressive technical learning resources:
 
-- [Exploring Linux](https://linux.bradpenney.io) — the OS C built, and where C tooling like `gcc` and `gdb` actually runs
+- [Exploring Linux](https://linux.bradpenney.io) — the operating system written in C, and where C tooling like `gcc` and `gdb` runs
 - [Exploring Computer Science](https://cs.bradpenney.io) — the compiler and parser theory behind how C source becomes a running program
-- [Exploring Python](https://python.bradpenney.io) — `CPython`, the reference interpreter, is itself written in C
+- [Exploring Python](https://python.bradpenney.io) — CPython, the reference interpreter, is itself written in C
 
 ## Subscribe by RSS
 
