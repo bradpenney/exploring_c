@@ -1,0 +1,8 @@
+# This site's place in the bradpenney.io network. exploring-toolkit network build
+# turns it, with the toolkit's site registry, into snippets/network.md.
+id = "c"
+
+[reasons]  # why this site links each sibling on its track; others use the registry blurb
+linux = "the operating system written in C, and where C tooling like `gcc` and `gdb` runs"
+cs = "the compiler and parser theory behind how C source becomes a running program"
+python = "CPython, the reference interpreter, is itself written in C"

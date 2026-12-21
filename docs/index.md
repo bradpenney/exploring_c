@@ -22,11 +22,9 @@ Planned topics *(in progress)* will cover the compilation process, pointers, the
 
 ## Part of the BradPenney.io Network
 
-C is the language underneath a lot of the other sites here: the Linux kernel, most compilers, and a good share of embedded firmware are written in it. This site is part of a family of progressive technical learning resources:
+C is the language underneath a lot of the other sites here: the Linux kernel, most compilers, and a good share of embedded firmware are written in it.
 
-- [Exploring Linux](https://linux.bradpenney.io) — the operating system written in C, and where C tooling like `gcc` and `gdb` runs
-- [Exploring Computer Science](https://cs.bradpenney.io) — the compiler and parser theory behind how C source becomes a running program
-- [Exploring Python](https://python.bradpenney.io) — CPython, the reference interpreter, is itself written in C
+--8<-- "snippets/network.md"
 
 ## Subscribe by RSS
 
