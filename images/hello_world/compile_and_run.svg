@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Compiling and running hello.c: gcc builds the executable or stops with an error; running it prints text and returns an exit status</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="24" y="70" width="236" height="214" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="142.0" y="98.0" font-size="17" fill="#fbbf24" text-anchor="middle" font-weight="bold">hello.c</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="128.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">#include &lt;stdio.h&gt;</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="149.0" font-size="13" fill="#a0aec0" text-anchor="start" font-weight="normal"></text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="170.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">int main(void) {</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="191.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">  printf("hello,</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="212.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">     world\n");</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="233.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">  return 0;</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="42.0" y="254.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="normal">}</text>
+<text x="142.0" y="306.0" font-size="13" fill="#a0aec0" text-anchor="middle" font-weight="normal">source code (text)</text>
+<ellipse cx="409.1" cy="219.0" rx="97.1" ry="8.3" fill="#000" fill-opacity="0.4"/>
+<polygon points="318.0,128.0 468.0,128.0 500.2,107.3 350.2,107.3" fill="#cca162"/>
+<rect x="318.0" y="128.0" width="150.0" height="86.0" fill="#b7791f"/>
+<rect x="318.0" y="128.0" width="150.0" height="86.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="468.0,214.0 468.0,128.0 500.2,107.3 500.2,193.3" fill="#644211"/>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="393.0" y="172.0" font-size="22" fill="#1a202c" text-anchor="middle" font-weight="bold">gcc</text>
+<text x="410.0" y="242.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">-std=c23 -Wall</text>
+<text x="410.0" y="258.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">-Wextra -pedantic</text>
+<line x1="262.0" y1="172.0" x2="312.0" y2="172.0" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M393,262 C393,300 393,318 393,334" fill="none" stroke="#fc8181" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="250" y="340" width="300" height="70" rx="10" fill="#fc8181" fill-opacity="0.12" stroke="#fc8181" stroke-width="2"/>
+<text x="400.0" y="362.0" font-size="14" fill="#fc8181" text-anchor="middle" font-weight="bold">no #include &lt;stdio.h&gt;</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="400.0" y="382.0" font-size="12" fill="#fc8181" text-anchor="middle" font-weight="normal">error: implicit declaration</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="400.0" y="398.0" font-size="12" fill="#fc8181" text-anchor="middle" font-weight="normal">of function ‘printf’  (no executable)</text>
+<line x1="508.0" y1="172.0" x2="556.0" y2="172.0" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+<ellipse cx="636.0" cy="219.0" rx="80.0" ry="7.2" fill="#000" fill-opacity="0.4"/>
+<polygon points="562.0,128.0 682.0,128.0 710.0,110.0 590.0,110.0" fill="#6c737e"/>
+<rect x="562.0" y="128.0" width="120.0" height="86.0" fill="#2d3748"/>
+<rect x="562.0" y="128.0" width="120.0" height="86.0" fill="url(#gloss)" opacity="0.6"/>
+<polygon points="682.0,214.0 682.0,128.0 710.0,110.0 710.0,196.0" fill="#181e27"/>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="622.0" y="176.0" font-size="20" fill="#fbbf24" text-anchor="middle" font-weight="bold">hello</text>
+<text x="640.0" y="242.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">native executable</text>
+<text x="532.0" y="160.0" font-size="12" fill="#48bb78" text-anchor="middle" font-weight="normal">builds</text>
+<text x="760.0" y="64.0" font-size="15" fill="#fbbf24" text-anchor="middle" font-weight="bold">./hello</text>
+<path d="M712,150 C740,120 750,104 782,96" fill="none" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M712,200 C740,236 750,262 782,274" fill="none" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="788" y="66" width="150" height="76" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="863.0" y="88.0" font-size="13" fill="#a0aec0" text-anchor="middle" font-weight="normal">standard output</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="863.0" y="118.0" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">hello, world</text>
+<text x="863.0" y="162.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">on the terminal</text>
+<rect x="788" y="244" width="150" height="76" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="863.0" y="266.0" font-size="13" fill="#a0aec0" text-anchor="middle" font-weight="normal">exit status</text>
+<rect x="835.0" y="281.0" width="56" height="32" rx="16.0" fill="#48bb78"/>
+<rect x="835.0" y="281.0" width="56" height="32" rx="16.0" fill="url(#gloss)"/>
+<text x="863.0" y="302.8" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">0</text>
+<text font-family="JetBrains Mono, Consolas, monospace" xml:space="preserve" x="863.0" y="340.0" font-size="13" fill="#fbbf24" text-anchor="middle" font-weight="normal">echo $?</text>
+<text x="863.0" y="360.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">read by scripts,</text>
+<text x="863.0" y="376.0" font-size="12" fill="#a0aec0" text-anchor="middle" font-weight="normal">make and CI</text>
+<text x="480.0" y="32.0" font-size="16" fill="#e6e6e6" text-anchor="middle" font-weight="bold">From hello.c to a running program: one fork at compile time, two outputs at run time</text>
+</svg>

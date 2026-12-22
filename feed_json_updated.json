@@ -1,0 +1,38 @@
+{
+    "version": "https://jsonfeed.org/version/1.1",
+    "title": "Exploring C",
+    "home_page_url": "https://c.bradpenney.io/",
+    "feed_url": "https://c.bradpenney.io/feed_json_updated.json",
+    "description": "Learn the C programming language from first principles \u2014 memory, pointers, and the fundamentals that underpin systems programming.",
+    "icon": "https://c.bradpenney.io/images/exploring_c.png",
+    "authors": [
+        {
+            "name": "Brad Penney"
+        }
+    ],
+    "language": "en",
+    "items": [
+        {
+            "id": "https://c.bradpenney.io/",
+            "url": "https://c.bradpenney.io/",
+            "title": "Home",
+            "content_html": "Modern C (C23) from first principles: compiling, pointers, memory, and how C programs talk to the operating system, with every example compiled and run.",
+            "image": null,
+            "date_modified": "2026-12-22T01:07:47-04:00",
+            "date_published": "2025-09-10T21:33:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://c.bradpenney.io/hello_world/",
+            "url": "https://c.bradpenney.io/hello_world/",
+            "title": "Hello World",
+            "content_html": "Write, compile and run hello world in C with gcc and strict C23 warnings, and see what each line, compiler flag and exit status actually does.",
+            "image": null,
+            "date_modified": "2026-12-22T01:07:47-04:00",
+            "date_published": "2025-09-12T09:32:00-03:00",
+            "authors": [],
+            "tags": []
+        }
+    ]
+}

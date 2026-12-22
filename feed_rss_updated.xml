@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet type="text/xsl" href="rss.xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    
+    <title>Exploring C</title>
+    <description>Learn the C programming language from first principles — memory, pointers, and the fundamentals that underpin systems programming.</description>
+    <link>https://c.bradpenney.io/</link>
+    <atom:link href="https://c.bradpenney.io/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
+
+    
+    <managingEditor>Brad Penney</managingEditor>
+    
+    <language>en</language>
+
+    
+    <pubDate>Tue, 22 Dec 2026 01:08:29 -0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:08:29 -0000</lastBuildDate>
+    <ttl>1440</ttl>
+
+    
+    <generator>MkDocs RSS plugin - v1.19.0</generator>
+
+    
+    
+    <image>
+      <url>https://c.bradpenney.io/images/exploring_c.png</url>
+      <title>Exploring C</title>
+      <link>https://c.bradpenney.io/</link>
+    </image>
+    
+
+    
+    
+    <item>
+      <title>Home</title>
+      
+      
+      
+      
+        
+      
+      <description>Modern C (C23) from first principles: compiling, pointers, memory, and how C programs talk to the operating system, with every example compiled and run.</description>
+      <link>https://c.bradpenney.io/</link>
+      <pubDate>Tue, 22 Dec 2026 01:07:47 -0400</pubDate>
+      <source url="https://c.bradpenney.io/feed_rss_updated.xml">Exploring C</source>
+      
+      <guid isPermaLink="true">https://c.bradpenney.io/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Hello World</title>
+      
+      
+      
+      
+        
+      
+      <description>Write, compile and run hello world in C with gcc and strict C23 warnings, and see what each line, compiler flag and exit status actually does.</description>
+      <link>https://c.bradpenney.io/hello_world/</link>
+      <pubDate>Tue, 22 Dec 2026 01:07:47 -0400</pubDate>
+      <source url="https://c.bradpenney.io/feed_rss_updated.xml">Exploring C</source>
+      
+      <guid isPermaLink="true">https://c.bradpenney.io/hello_world/</guid>
+      
+    </item>
+    
+  </channel>
+</rss>
